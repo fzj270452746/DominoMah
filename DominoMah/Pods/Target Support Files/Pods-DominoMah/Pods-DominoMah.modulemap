@@ -1,0 +1,6 @@
+framework module Pods_DominoMah {
+  umbrella header "Pods-DominoMah-umbrella.h"
+
+  export *
+  module * { export * }
+}
